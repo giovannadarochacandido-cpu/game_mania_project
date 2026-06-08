@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="script.js"></script>
+    <title>Login</title>
+    <link rel="stylesheet" href="./login.css" />
+  </head>
+  <header>
+     <!-- cabeçalho -->
+       <div class="barra">
+        <a href="game_mania.html"> <img width="120" src="../logo.png" alt="logo game mania" /></a>    
+        
+        <!--caixa de pesquisa-->
+        <div id="Busca">
+        <input type="text" id="txtBusca" palceholder="Pesquisar produto"/>
+        <img width="20" src="../lupa.png" id="btnBusca" alt="Buscar"/>
+        </div>
+  
+  
+        <br>
+       
+  </header>
+   
+  <body>
+    <!-- Produtos -->   
+      <section class="produtos">
+       <nav>
+        <ul>
+         <li><a href="#">Pc</a></li>
+         <li><a href="#">Jogos</a></li>
+         <li><a href="#">Notebooks</a></li>
+         <li><a href="#">Acessórios</a></li>
+         <li><a href="#">Cadeiras</a></li>
+         <li><a href="#">Lançamentos</a></li>
+        </ul>
+       </nav>
+      </section>
+    <form>
+      <h3>Login</h3>
+      <input type="text" placeholder="Login" id="Usuario" />
+      <input type="password" placeholder="Senha" id="senha" />
+      <input type="button" value="login" class="btn btn-primary" id="bt-login" onclick="login()"/>
+    </form>
+    
+    <section class="cadastro">
+      <h2>Não é cadastrado ainda? Cadastre-se!</h2>
+      <a href="gamemania_cadastro.html"><h1><button>Cadastre-se</button></h1></a>
+    </section>
+  </body>
+  <footer>
+    
+  </footer>
+</html>

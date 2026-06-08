@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="./cadastro.css" />
+    <script src="./script.js"></script>
+  </head>
+  <header>
+     <!-- cabeçalho -->
+       <div class="barra">
+        <a href="game_mania.html"> <img width="120" src="../logo.png" alt="logo game mania" /></a>    
+        
+        <!--caixa de pesquisa-->
+        <div id="Busca">
+        <input type="text" id="txtBusca" palceholder="Pesquisar produto"/>
+        <img width="20" src="../lupa.png" id="btnBusca" alt="Buscar"/>
+        </div>     
+  </header>
+
+  <body>
+    <section id="cadastro">
+      <div id="form-cadastrar">
+        <h1>Criar minha conta</h1>
+        <p>Informe os seus dados abaixo para criar uma conta:</p>
+        <div class="d-flex justifi-content-center"><form method="post"action="" id="login">
+         <p>
+          <strong><label for="usuário">Usuário:</label></strong>
+          <input id="usuário" name="usuário" required="required" type="text" placeholder="ex.nome de usuário" class="form-control"/>
+         </p>
+         <p>
+          <strong><label for="email">E-mail:</label></strong>
+          <input id="email" name="email" required="required" type="email" placeholder="seu@email.com.br" class="form-control"/>
+         </p>
+         <p>
+          <strong><label for="senha">Senha:</label></strong>
+          <input id="senha" name="senha" required="required" type="password" placeholder="Mínimo de 6 caracteres" class="form-control"/>
+         </p>
+         <p>
+          <input type="button" value="cadastrar" class="btn btn-primary" id="bt-cadastrar" onclick="cadastro()"/>
+         </p>
+        </form>
+      </div>
+      </div>
+    </section>
+  </body>
+  <footer>
+    
+  </footer>

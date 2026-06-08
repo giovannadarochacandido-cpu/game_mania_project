@@ -1,0 +1,67 @@
+header {
+  background-color: #373131;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+body {
+  width: 100%;
+  height: 100%;
+}
+form {
+  width: 300px;
+  margin: 200px auto;
+  text-align: center;
+}
+input {
+  display: block;
+  margin: 10px auto;
+  width: 250px;
+  height: 30px;
+}
+.cadastro {
+  text-align: center;
+}
+#txtBusca {
+  float: left;
+  background-color: #d9d9d9;
+  border-radius: 15px;
+  padding-left: 10px;
+  font-style: italic;
+  font-size: 18px;
+  border: none;
+  height: 30px;
+  width: 400px;
+  margin-top: 40px;
+}
+#btnBusca {
+  margin-top: 40px;
+}
+.produtos {
+  margin-top: 3px;
+  margin-left: 40px;
+  margin-right: 40px;
+  align-items: center;
+}
+.produtos a {
+  color: #373131;
+  text-decoration: none;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+}
+nav ul li {
+  list-style: none;
+  padding: 10px;
+  font-size: 19px;
+}
+.barra {
+  padding: 3%;
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+}
